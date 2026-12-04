@@ -1,0 +1,28 @@
+{
+  "hotelek": [
+    {
+      "id": "1",
+      "nev": "Hotel Budapest",
+      "ar": 25000,
+      "elerheto": true,
+      "csillagok": 4,
+      "wellness": true
+    },
+    {
+      "id": "2",
+      "nev": "Balaton Hotel",
+      "ar": 18000,
+      "elerheto": false,
+      "csillagok": 3,
+      "wellness": false
+    },
+    {
+      "id": "3",
+      "nev": "Grand Hotel",
+      "ar": 45000,
+      "elerheto": true,
+      "csillagok": 5,
+      "wellness": true
+    }
+  ]
+}

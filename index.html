@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotelek nyilvántartása</title>
+  </head>
+  <body>
+    <div class="container mt-4">
+      <h1 class="text-center mb-4">Hotelek nyilvántartása</h1>
+
+      <h2>Új hotel felvétele</h2>
+      <form id="hotelForm" class="mb-4">
+        <div class="mb-3">
+          <label for="nev" class="form-label">Hotel neve</label>
+          <input type="text" id="nev" class="form-control" required />
+        </div>
+        <div class="mb-3">
+          <label for="ar" class="form-label">Éjszakánkénti ár (Ft)</label>
+          <input type="number" id="ar" class="form-control" min="1" required />
+        </div>
+        <div class="mb-3">
+          <label for="csillagok" class="form-label">Csillagok száma</label>
+          <input
+            type="number"
+            id="csillagok"
+            class="form-control"
+            min="1"
+            max="5"
+            required
+          />
+        </div>
+        <div class="form-check mb-3">
+          <input type="checkbox" id="elerheto" class="form-check-input" />
+          <label for="elerheto" class="form-check-label">Elérhető</label>
+        </div>
+        <div class="form-check mb-3">
+          <input type="checkbox" id="wellness" class="form-check-input" />
+          <label for="wellness" class="form-check-label">Wellness</label>
+        </div>
+        <button type="submit" class="btn btn-primary">Hozzáadás</button>
+      </form>
+
+      <h2>Hotelek listája</h2>
+      <div class="table-responsive">
+        <table class="table table-striped table-bordered text-center">
+          <thead class="table-dark">
+            <tr>
+              <th>Hotel neve</th>
+              <th>Éjszakánkénti ár</th>
+              <th>Elérhető</th>
+              <th>Csillagok száma</th>
+              <th>Wellness</th>
+              <th>Művelet</th>
+            </tr>
+          </thead>
+          <tbody id="hotelLista"></tbody>
+        </table>
+      </div>
+
+      <div class="card bg-light p-3 mt-4 mb-4">
+        <h2>Statisztika</h2>
+        <p>Hotelek száma: <span id="darab"></span></p>
+        <p>Árak összege: <span id="osszeg"></span></p>
+        <p>Átlagár: <span id="atlag"></span></p>
+        <p>Elérhető hotelek: <span id="elerhetoDb"></span></p>
+        <p>Wellnesses hotelek: <span id="wellnessDb"></span></p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

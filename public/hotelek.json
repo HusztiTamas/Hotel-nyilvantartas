@@ -1,0 +1,45 @@
+{
+  "hotelek": [
+    {
+      "id": "1",
+      "nev": "Hotel Budapest",
+      "ar": 25000,
+      "elerheto": true,
+      "csillagok": 4,
+      "wellness": true
+    },
+    {
+      "id": "2",
+      "nev": "Balaton Hotel",
+      "ar": 18000,
+      "elerheto": false,
+      "csillagok": 3,
+      "wellness": false
+    },
+    {
+      "id": "3",
+      "nev": "Grand Hotel",
+      "ar": 45000,
+      "elerheto": true,
+      "csillagok": 5,
+      "wellness": true
+    },
+    {
+      "nev": "s",
+      "ar": 2,
+      "csillagok": 2,
+      "elerheto": true,
+      "wellness": false,
+      "id": "BmtVhhjXsRY"
+    },
+    {
+      "nev": "f",
+      "ar": 3,
+      "csillagok": 1,
+      "elerheto": false,
+      "wellness": false,
+      "id": "ex4Brf1yknk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

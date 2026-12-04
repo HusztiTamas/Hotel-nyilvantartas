@@ -1,0 +1,19 @@
+{
+  "name": "adatnyilv-ntart-alkamlmaz-s",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "json-server public/db.json"
+  },
+  "devDependencies": {
+    "json-server": "^1.0.0-beta.15",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.9"
+  }
+}
